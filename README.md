@@ -39,14 +39,21 @@ Existing plant pathology models for Ceylon Cinnamon typically rely on heavy neur
 • Edge & Prototyping: ONNX Runtime, TensorFlow Lite, Streamlit / Flutter
 
 
-├── data/                   # Dataset scripts, EXIF metadata stripper, and split manifests
-├── preprocessing/          # OpenCV lesion segmentation & severity label generator
-├── models/                 # Multi-task MobileNetV3, EfficientNet-B0, and ShuffleNetV2 definitions
-├── training/               # Joint loss functions, training loops, and hyperparameter configs
-├── xai/                    # Grad-CAM and HiRes-CAM visualization scripts
-├── evaluation/             # Classification (Macro F1), Regression (MAE, RMSE, R²), & latency benchmarks
-├── app/                    # Offline proof-of-concept diagnostic prototype
-└── requirements.txt        # Project dependencies
+├── data/                    Dataset scripts, EXIF metadata stripper, and split manifests
+
+├── preprocessing/           OpenCV lesion segmentation & severity label generator
+
+├── models/                  Multi-task MobileNetV3, EfficientNet-B0, and ShuffleNetV2 definitions
+
+├── training/                Joint loss functions, training loops, and hyperparameter configs
+
+├── xai/                     Grad-CAM and HiRes-CAM visualization scripts
+
+├── evaluation/              Classification (Macro F1), Regression (MAE, RMSE, R²), & latency benchmarks
+
+├── app/                     Offline proof-of-concept diagnostic prototype
+
+└── requirements.txt         Project dependencies
 
 
 # Dataset & Ethics
